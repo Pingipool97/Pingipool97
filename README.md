@@ -14,6 +14,7 @@ Sito, gestionale e automazioni per attività reali, dalla progettazione alla pub
 | [Aethere](https://github.com/Pingipool97/aethere-case-study) | Moda: e-commerce e gestionale con ordini, magazzino per taglia, spedizioni, campagne, editor del sito | Next.js, Firebase, Stripe |
 | [Habitus](https://github.com/Pingipool97/habitus-case-study) | Studio di fisioterapia: cartella e appuntamenti, dati cifrati, AI sempre approvata dal medico | Next.js, Prisma, PostgreSQL |
 | [Beauty By LillaCamilla](https://github.com/Pingipool97/lillacamilla-case-study) | Studio nails e ciglia: prenotazioni con caparra, agenda, clienti, comunicazioni scritte con l'AI | JavaScript, Firebase, Stripe |
+| [Gestionale per un bar](https://github.com/Pingipool97/gestionale-bar-case-study) (in costruzione) | Magazzino, HACCP, fornitori e ricette dal telefono, con AI che legge bolle e fatture | TypeScript, Firebase, Claude |
 
 ### Prodotti e ricerca
 
